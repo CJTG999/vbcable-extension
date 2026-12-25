@@ -1,9 +1,28 @@
 {
   "manifest_version": 3,
-  "name": "VBCable Screen Audio Bridge",
-  "version": "1.0.0",
-  "description": "Routes shared-screen audio into an installed virtual audio cable so it can be selected as a microphone.",
-  "action": { "default_popup": "popup.html", "default_title": "Audio Bridge" },
-  "permissions": ["tabCapture"],
-  "background": { "service_worker": "background.js" }
+  "name": "Discord Screen Audio Mic",
+  "version": "1.1.0",
+  "description": "Mix shared-screen audio into Discord web's microphone stream with a simple volume control. No virtual cable required.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://discord.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Discord Audio Mic"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://discord.com/*"
+      ],
+      "js": [
+        "discord-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
 }
