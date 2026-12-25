@@ -3,24 +3,13 @@
   "name": "Discord Screen Audio Mic",
   "version": "1.1.0",
   "description": "Mix shared-screen audio into Discord web's microphone stream with a simple volume control. No virtual cable required.",
-  "permissions": [
-    "storage"
-  ],
-  "host_permissions": [
-    "https://discord.com/*"
-  ],
-  "action": {
-    "default_popup": "popup.html",
-    "default_title": "Discord Audio Mic"
-  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://discord.com/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Discord Audio Mic" },
   "content_scripts": [
     {
-      "matches": [
-        "https://discord.com/*"
-      ],
-      "js": [
-        "discord-bridge.js"
-      ],
+      "matches": ["https://discord.com/*"],
+      "js": ["discord-bridge.js"],
       "run_at": "document_start",
       "world": "MAIN"
     }
