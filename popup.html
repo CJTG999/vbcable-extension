@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>
+body{font:14px system-ui;background:#17191f;color:#f4f4f7;width:260px;padding:16px;margin:0}h2{margin:0 0 12px;font-size:18px}p{color:#aeb3c2;font-size:12px;line-height:1.5}button{width:100%;border:0;border-radius:8px;padding:11px;background:#5865f2;color:white;font-weight:600;cursor:pointer;margin:8px 0}label{display:block;margin-top:14px}input{width:100%;margin-top:8px}#status{font-size:12px;color:#9ee6b0;margin-top:10px}
+</style></head><body>
+<h2>Audio Bridge</h2>
+<p>Capture audio from the current Chrome tab and send it to your virtual cable output. In Discord, choose the cable's recording/input device as your mic.</p>
+<button id="start">Start tab audio capture</button>
+<button id="stop" style="background:#363944">Stop capture</button>
+<label>Volume <strong id="val">100%</strong><input id="volume" type="range" min="0" max="100" value="100"></label>
+<div id="status">Ready</div><p>For all desktop audio, use Windows sound routing to send system output into your virtual cable. This extension captures Chrome tab audio only.</p>
+<script src="popup.js"></script></body></html>
