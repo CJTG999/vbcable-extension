@@ -1,1 +1,1 @@
-document.getElementById("open").onclick=()=>chrome.tabs.create({url:chrome.runtime.getURL("capture.html")});
+document.getElementById("open").addEventListener("click",()=>chrome.tabs.create({url:"https://discord.com/app"}));
